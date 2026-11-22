@@ -36,7 +36,7 @@ export const initialBoard: KanbanBoard<Task> = {
         {
           id: 'k-7',
           title: 'Custom drag preview',
-          description: 'renderDragPreview, coming in 0.3.0.',
+          description: 'Draw the lifted card with renderDragPreview.',
           priority: 'medium',
           tags: ['dnd'],
         },

@@ -18,7 +18,7 @@ Customizable drag-and-drop Kanban board for React Native, built on [Reanimated](
 - 🎨 **Fully themeable.** Theme tokens, light/dark/auto presets, per-part style overrides and render props.
 - 🚀 **UI-thread drag & drop.** Long-press to drag, auto-scroll, smooth reordering on Reanimated 4.
 - 🔁 **react-kanban–style API.** Controlled and uncontrolled modes plus pure helpers (`moveCard`, `addCard`, …).
-- ♿ **Accessible.** Screen-reader actions for moving cards (planned for v1).
+- ♿ **Accessible.** Screen-reader actions for moving cards and columns.
 
 ## Installation
 
@@ -418,7 +418,7 @@ Data types: `KanbanBoard`, `KanbanColumn`, `KanbanCard`, `KanbanId`, `CardSource
 - [x] **0.2.0: Card drag & drop.** Long-press drag, placeholder, auto-scroll, controlled/uncontrolled, callbacks.
 - [x] **0.3.0: Drag customization.** `dragStyle`, custom drag preview and placeholder, activation delay, auto-scroll settings, `canDragCard`/`canDropCard`.
 - [x] **0.4.0: Columns & scale.** Column reordering, card virtualization, 500+ card benchmarks.
-- [ ] **1.0.0: Polish.** Accessibility, RTL, tablets, a web demo and a [migration guide](./docs/migrating-from-react-kanban.md) from react-kanban (all done; release next).
+- [x] **1.0.0: Polish.** Accessibility, RTL, tablets, a web demo and a [migration guide](./docs/migrating-from-react-kanban.md) from react-kanban.
 
 ## Example apps
 
