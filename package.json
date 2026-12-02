@@ -44,7 +44,11 @@
     "gesture-handler",
     "expo",
     "ios",
-    "android"
+    "android",
+    "web",
+    "rtl",
+    "accessibility",
+    "virtualized"
   ],
   "repository": {
     "type": "git",
